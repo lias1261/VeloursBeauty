@@ -1,0 +1,198 @@
+:root {
+    --vb-gold-rose: #C28B6A;
+    --vb-marble: #F8F4F0;
+    --vb-dark-brown: #3C2A1E;
+    --vb-nude-bright: #FFFAF5;
+    --white: #FFFFFF;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: var(--vb-marble);
+    color: var(--vb-dark-brown);
+    line-height: 1.6;
+}
+
+/* Identidad y Navegacion */
+header {
+    background-color: var(--white);
+    padding: 2.5rem 1rem;
+    text-align: center;
+    border-bottom: 1px solid var(--vb-gold-rose);
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    letter-spacing: 6px;
+    color: var(--vb-dark-brown);
+    text-transform: uppercase;
+}
+
+.slogan {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 1.1rem;
+    color: var(--vb-gold-rose);
+    margin-top: 5px;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--vb-dark-brown);
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    transition: 0.3s;
+}
+
+nav a:hover, nav a.active { 
+    color: var(--vb-gold-rose); 
+    font-weight: bold;
+}
+
+/* Pagina de Inicio */
+.hero {
+    height: 75vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background: linear-gradient(rgba(255,255,255,0.3), rgba(255,255,255,0.3)), 
+                url('Luxury beauty products in warm elegance.jpg');
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-card {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 4rem;
+    border: 1px solid var(--vb-gold-rose);
+    box-shadow: 15px 15px 0px var(--vb-gold-rose);
+}
+
+.btn-main {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: var(--vb-dark-brown);
+    color: var(--white);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    background: var(--vb-gold-rose);
+}
+
+/* Pagina de Rutina y Productos */
+.content-container {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.product-step {
+    background: var(--white);
+    margin-bottom: 50px;
+    padding: 30px;
+    border-radius: 4px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.product-grid {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.product-grid img {
+    flex: 1;
+    max-width: 550px;
+    width: 100%;
+    border: 1px solid #eee;
+}
+
+.product-grid .text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.tag {
+    display: inline-block;
+    border: 1px solid var(--vb-gold-rose);
+    color: var(--vb-gold-rose);
+    padding: 4px 12px;
+    font-size: 0.7rem;
+    border-radius: 20px;
+    margin-top: 10px;
+}
+
+/* Pagina de Filosofia */
+.philosophy-page {
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+}
+
+.philosophy-layout {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.value-item {
+    background: var(--white);
+    padding: 40px;
+    border-top: 4px solid var(--vb-gold-rose);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.03);
+}
+
+.value-label {
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--vb-gold-rose);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Pie de Pagina */
+footer {
+    background: var(--vb-dark-brown);
+    color: var(--vb-marble);
+    padding: 50px 20px;
+    text-align: center;
+    margin-top: 100px;
+}
